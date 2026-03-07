@@ -14,7 +14,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "ko-KR",
-    baseUrl: "jeongyunnim.github.io/AI_tool_Archiving_site",
+    baseUrl: "jeongyunnim.github.io/AI_tool_summary",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {
